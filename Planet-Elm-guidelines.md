@@ -1,7 +1,7 @@
 Planet Elm is an aggregated list of feeds about Elm from around the web. It provides a place for interesting content from around the community that may not fit the existing topical sections of Elm.org, Groups.Elm.org, and other official forums. Its purpose is the sharing of useful and relevant Elm-related knowledge; posts that are aggregated on the planet should help others learn details about Elm that they might not otherwise encounter.
 Content on Planet Elm is discarded after 16 weeks.
 
-### Content that's great for Planet Elm :
+### Content that's great for Planet Elm:
 
 * __How-tos, guides, and tutorials__ that highlight how to use Elm effectively.
 * __Case studies__ that highlight how Elm was used on a project.
