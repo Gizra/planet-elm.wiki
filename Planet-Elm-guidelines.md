@@ -46,4 +46,4 @@ An example can be found [here](https://github.com/Gizra/Gizra/blob/master/app/el
 
 
 --
-Copied and adapted from [Planet Drupal guidelines](https://www.Elm.org/planet/guidelines)
+Copied and adapted from [Planet Drupal guidelines](https://www.drupal.org/planet/guidelines)
