@@ -18,7 +18,7 @@ Content on Planet Elm is discarded after 16 weeks.
 
 If you have content fitting the requirements above, then here are the next steps.
 
-1. You __must__ have an RSS feed that contains only content appropriate for Elm Planet. If your site uses Elm, you can create a "Elm Planet" taxonomy term and use it to tag any content you want to appear on the Planet. Elm automatically creates an RSS feed for each taxonomy term, and you can submit that term’s feed URL in your Elm Planet application. Alternatively, you can use the Elm Planet feature module, which uses Flag and Views modules to create the feed. If you are not using Elm, you will need to make sure your site can create a feed just for your Planet content.
+1. You __must__ have an RSS feed that contains only content appropriate for Elm Planet.
 1. Your feed __must__ have at least two posts already so we can evaluate the content and make sure it is appropriate for the Planet.
 1. Your feed __must__ pass [source code validation](http://validator.w3.org/feed/), since the aggregator we are using is very strict about parsing feed source code.
 1. It is __recommended__ that you trim, or use a summary for your feed content between 600 and 1000 characters. Due to the number of posts on the Planet, this will make it more pleasant for readers to find what is interesting for them without having to scroll page after page.
